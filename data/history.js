@@ -23880,5 +23880,28 @@ window.DAM_HISTORY = {
     "asOf": "2026-12-02"
    }
   }
+ },
+ "2026-12-03": {
+  "asOf": "2026-12-03",
+  "dams": {
+   "mullaperiyar": {
+    "level": 119.69,
+    "unit": "ft",
+    "levelM": 36.48,
+    "frl": 152.0,
+    "permitted": 142.0,
+    "lastYear": 139.21,
+    "blue": null,
+    "orange": null,
+    "red": null,
+    "storagePct": null,
+    "storageMcm": 47.01,
+    "capacityMcm": 273.51,
+    "release": null,
+    "gates": null,
+    "alert": "none",
+    "asOf": "2026-12-03"
+   }
+  }
  }
 };
