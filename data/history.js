@@ -32097,6 +32097,24 @@ window.DAM_HISTORY = {
     "gates": "No spillway release",
     "alert": "none",
     "asOf": "2026-12-16T11:00:00+05:30"
+   },
+   "mullaperiyar": {
+    "level": 117.85,
+    "unit": "ft",
+    "levelM": 35.92,
+    "frl": 152.0,
+    "permitted": 142.0,
+    "lastYear": 135.3,
+    "blue": null,
+    "orange": null,
+    "red": null,
+    "storagePct": null,
+    "storageMcm": 37.62,
+    "capacityMcm": 273.51,
+    "release": null,
+    "gates": null,
+    "alert": "none",
+    "asOf": "2026-12-16"
    }
   }
  },
