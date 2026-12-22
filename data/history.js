@@ -34835,6 +34835,24 @@ window.DAM_HISTORY = {
     "gates": "4/16 spillway shutters opened @30cm each.",
     "alert": "none",
     "asOf": "2026-12-21T11:00:00+05:30"
+   },
+   "mullaperiyar": {
+    "level": 117.26,
+    "unit": "ft",
+    "levelM": 35.74,
+    "frl": 152.0,
+    "permitted": 142.0,
+    "lastYear": 133.86,
+    "blue": null,
+    "orange": null,
+    "red": null,
+    "storagePct": null,
+    "storageMcm": 34.61,
+    "capacityMcm": 273.51,
+    "release": null,
+    "gates": null,
+    "alert": "none",
+    "asOf": "2026-12-21"
    }
   }
  },
