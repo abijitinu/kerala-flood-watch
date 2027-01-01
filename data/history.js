@@ -41671,6 +41671,24 @@ window.DAM_HISTORY = {
     "gates": "1/19 Shutters opened @20 cm.",
     "alert": "none",
     "asOf": "2026-12-31T11:00:00+05:30"
+   },
+   "mullaperiyar": {
+    "level": 116.01,
+    "unit": "ft",
+    "levelM": 35.36,
+    "frl": 152.0,
+    "permitted": 142.0,
+    "lastYear": 131.79,
+    "blue": null,
+    "orange": null,
+    "red": null,
+    "storagePct": null,
+    "storageMcm": 28.25,
+    "capacityMcm": 273.51,
+    "release": null,
+    "gates": null,
+    "alert": "none",
+    "asOf": "2026-12-31"
    }
   }
  },
